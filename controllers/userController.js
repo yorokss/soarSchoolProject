@@ -6,7 +6,7 @@ const logger = require("../utils/logger");
 const School = require("../models/School");
 
 const Student = require("../models/Student");
-const ClassStudentAssoc = require("../models/classStudentAssoc");
+const ClassStudentAssoc = require("../models/ClassStudentAssoc");
 
 const registerAdmin = async (req, res) => {
   try {

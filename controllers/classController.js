@@ -3,7 +3,7 @@ const sendErrorResponse = require("../utils/sendError");
 const logger = require("../utils/logger");
 const School = require("../models/School");
 const Student = require("../models/Student");
-const ClassStudentAssoc = require("../models/classStudentAssoc");
+const ClassStudentAssoc = require("../models/ClassStudentAssoc");
 const createClass = async (req, res) => {
   try {
     const { className, classTeacher, classCapacity, section } =
