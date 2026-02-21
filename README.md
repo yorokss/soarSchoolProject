@@ -1,4 +1,19 @@
 # 🏫 School Management System API
+🌐 Live Links
+
+🚀 Deployed Application:
+https://soarschoolproject.onrender.com/
+
+📘 Swagger API Documentation:
+https://soarschoolproject.onrender.com/api-docs
+
+💻 GitHub Repository:
+https://github.com/yorokss/soarSchoolProject.git
+
+🗄 Database Schema Diagram:
+https://dbdiagram.io/d/6998b28cbd82f5fce2560179
+
+
 
 A secure RESTful API built using **Node.js**, **Express.js**, and **MongoDB** that enables management of Schools, Classrooms, and Students with **Role-Based Access Control (RBAC)**.
 
